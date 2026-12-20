@@ -8,7 +8,7 @@ Open `index.html` in a browser. For install and offline support, serve the folde
 
 ## Publish on GitHub Pages
 
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The site will be available at `https://swimminggoat13-hash.github.io/sport-stretch-planner/` after Pages finishes publishing.
+The included GitHub Actions workflow deploys the site on every push to `main`. In the repository, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then save. The site will be available at `https://swimminggoat13-hash.github.io/sport-stretch-planner/` after the workflow finishes.
 
 On iPhone, open the published site in Safari, tap **Share**, then **Add to Home Screen**.
 
